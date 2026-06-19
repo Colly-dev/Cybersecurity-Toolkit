@@ -1,11 +1,8 @@
-## Root `README.md`
-
-```markdown
 # CyberSecurity-Toolkit
 
 A collection of standalone Python CLI tools built for security assessment workflows — covering network reconnaissance, attack surface mapping, evidence collection, token security review, and API security testing.
 
-Each tool is self-contained, has its own `requirements.txt`, and can be run independently.
+Each tool is self-contained, has its own requirements.txt, and can be run independently.
 
 ## Tools
 
@@ -29,34 +26,24 @@ Each tool is self-contained, has its own `requirements.txt`, and can be run inde
 
 ## Setup
 
-Each tool has its own dependencies. From the repo root:
+Each tool has its own dependencies. From the repo root, navigate into a tool folder and install:
 
-```bash
-cd tool-folder-name
-pip install -r requirements.txt
-python main.py --help
-```
+    cd tool-folder-name
+    pip install -r requirements.txt
+    python main.py --help
 
 Or set up one shared virtual environment for the whole repo:
 
-```bash
-python -m venv venv
-# Windows
-.\venv\Scripts\Activate
-# macOS/Linux
-source venv/bin/activate
-pip install -r nmap-automation-toolkit/requirements.txt -r screenshot-reporter/requirements.txt -r subdomain-enum-suite/requirements.txt -r jwt-security-analyzer/requirements.txt -r api-fuzzer-pro/requirements.txt -r burp-payload-generator/requirements.txt
-```
+    python -m venv venv
+    .\venv\Scripts\Activate
+    pip install -r nmap-automation-toolkit/requirements.txt -r screenshot-reporter/requirements.txt -r subdomain-enum-suite/requirements.txt -r jwt-security-analyzer/requirements.txt -r api-fuzzer-pro/requirements.txt -r burp-payload-generator/requirements.txt
 
 ## Disclaimer
 
-These tools are intended strictly for **authorized security testing**. Always obtain written permission before scanning, fuzzing, or assessing any system you do not own. The author is not responsible for misuse.
+These tools are intended strictly for authorized security testing. Always obtain written permission before scanning, fuzzing, or assessing any system you do not own. The author is not responsible for misuse.
 
 ## Author
 
 **Colly Kip**
 Cybersecurity Professional | Penetration Tester | SaaS Developer
 [collykip.tech](https://collykip.tech) · [GitHub](https://github.com/collykip)
-
-```
-
